@@ -1,0 +1,68 @@
+THIRD-PARTY AUDIO CREDITS
+
+Pixabay sound effects
+License: Pixabay Content License
+https://pixabay.com/service/license-summary/
+
+The following sound effects are used as part of the game. Pixabay states that
+attribution is not required under its Content License, but the project records
+the creator and source page here for provenance.
+
+UI Sound 70 — juniorsoundays
+https://pixabay.com/sound-effects/film-special-effects-ui-sound-70-527837/
+
+UI Sound 24 — juniorsoundays
+https://pixabay.com/sound-effects/film-special-effects-ui-sound-24-527861/
+
+UI Mission Complete Chime — SoundShelfStudio
+https://pixabay.com/sound-effects/film-special-effects-ui-mission-complete-chime-527522/
+
+Digital Success Chime — SoyNoviembre
+https://pixabay.com/sound-effects/search/digital%20success%20chime/
+
+UI Loading End Fail — SoundShelfStudio
+https://pixabay.com/sound-effects/search/ui%20loading%20end%20fail/
+
+UI Interface 03 — Universfield
+https://pixabay.com/sound-effects/film-special-effects-ui-interface-03-277552/
+
+soft_pop — mikeaveloo
+https://pixabay.com/sound-effects/film-special-effects-soft-pop-538611/
+
+Deep UI Chime — SoundShelfStudio
+https://pixabay.com/sound-effects/technology-deep-ui-chime-585839/
+
+UI Error Pop — SoundShelfStudio
+https://pixabay.com/sound-effects/film-special-effects-ui-error-pop-515668/
+
+UI Click Soft — SoundShelfStudio
+https://pixabay.com/sound-effects/technology-ui-click-soft-512213/
+
+Deep Whoosh – Bass Impact Effect #02 — AberrantRealities
+https://pixabay.com/sound-effects/film-special-effects/deep-whoosh-bass-impact-effect-02-407111/
+
+Clean Whoosh — DRAGON-STUDIO
+https://pixabay.com/sound-effects/film-special-effects-clean-whoosh-382726/
+
+UI Digital Coin Collect — SoundShelfStudio
+https://pixabay.com/sound-effects/film-special-effects-ui-digital-coin-collect-524081/
+
+energy hum — firestorm185
+https://pixabay.com/sound-effects/film-special-effects-energy-hum-29083/
+
+Deep Whoosh – Bass Impact Effect #03 — AberrantRealities
+https://pixabay.com/sound-effects/film-special-effects/deep-whoosh-bass-impact-effect-03-407109/
+
+Low UI Error Buzz — Technology
+https://pixabay.com/sound-effects/technology-low-ui-error-buzz-608634/
+
+BACKGROUND MUSIC CREDIT
+
+Absolute Space & Sci-Fi — Voltz Supreme
+Music by Voltz Supreme
+https://voltzsupreme.itch.io/absolute-space-sci-fi
+
+The pack permits commercial and non-commercial use with the credit above.
+Looping, trimming, fading and file-format conversion for game implementation are
+permitted. Do not redistribute, resell, share or include the original audio files
+in a music pack, sample library or asset collection.

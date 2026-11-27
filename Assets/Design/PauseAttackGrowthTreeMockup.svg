@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">일시정지 패널 내 공격 성장 트리 목업</title>
+  <desc id="desc">왼쪽에 활성 공격 목록, 오른쪽에 선택된 포격의 읽기 전용 성장 트리를 둔 스테이지 일시정지 UI 목업.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111925"/>
+      <stop offset="1" stop-color="#071019"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#25334a"/>
+      <stop offset="1" stop-color="#182439"/>
+    </linearGradient>
+    <linearGradient id="selected" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8b048"/>
+      <stop offset="1" stop-color="#e46532"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#020710" flood-opacity=".6"/>
+    </filter>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .k { font-family: 'SUITE', 'Noto Sans KR', sans-serif; }
+      .title { fill: #f4f8ff; font-size: 28px; font-weight: 700; }
+      .subtitle { fill: #9baac2; font-size: 15px; }
+      .label { fill: #eef4ff; font-size: 17px; font-weight: 700; }
+      .small { fill: #afbdd1; font-size: 13px; }
+      .tiny { fill: #8192ad; font-size: 11px; }
+      .nodeTitle { fill: #f4f8ff; font-size: 15px; font-weight: 700; text-anchor: middle; }
+      .nodeText { fill: #aebbd0; font-size: 11px; text-anchor: middle; }
+      .lockedTitle { fill: #7788a1; font-size: 15px; font-weight: 700; text-anchor: middle; }
+      .lockedText { fill: #58697f; font-size: 11px; text-anchor: middle; }
+    </style>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#background)"/>
+  <g opacity=".25" stroke="#40516b" stroke-width="1">
+    <path d="M0 110H1600M0 220H1600M0 330H1600M0 440H1600M0 550H1600M0 660H1600M0 770H1600"/>
+    <path d="M120 0V900M280 0V900M440 0V900M600 0V900M760 0V900M920 0V900M1080 0V900M1240 0V900M1400 0V900"/>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="88" y="66" width="1424" height="768" rx="24" fill="url(#panel)" stroke="#41536d" stroke-width="2"/>
+    <rect x="88" y="66" width="1424" height="86" rx="24" fill="#2b3b56"/>
+    <path d="M88 128h1424v24H88z" fill="#2b3b56"/>
+  </g>
+
+  <g class="k">
+    <text x="132" y="119" class="title">일시정지</text>
+    <text x="284" y="117" class="subtitle">스테이지 3 · 웨이브 12</text>
+    <rect x="1380" y="89" width="92" height="40" rx="12" fill="#354965" stroke="#536987"/>
+    <text x="1426" y="115" class="label" text-anchor="middle">계속하기</text>
+  </g>
+
+  <!-- Active attack list -->
+  <g class="k">
+    <rect x="112" y="176" width="292" height="630" rx="18" fill="#111d2e" stroke="#344863"/>
+    <text x="140" y="217" class="label">활성 공격</text>
+    <text x="140" y="241" class="small">아이콘을 눌러 성장 경로 확인</text>
+
+    <g transform="translate(130 266)">
+      <rect width="256" height="78" rx="14" fill="url(#selected)"/>
+      <rect x="12" y="12" width="54" height="54" rx="12" fill="#633323" opacity=".65"/>
+      <path d="M29 50l12-23 11 23h-8v8h-6v-8z" fill="#ffe2a9"/>
+      <text x="82" y="32" class="label">포격</text>
+      <text x="82" y="53" class="small" fill="#fff1d1">성장 7 / 13</text>
+      <circle cx="230" cy="39" r="10" fill="#fff0cc"/><path d="M226 39l3 3 6-7" fill="none" stroke="#a94e24" stroke-width="2"/>
+    </g>
+
+    <g transform="translate(130 356)">
+      <rect width="256" height="64" rx="14" fill="#1d2c42" stroke="#344a67"/>
+      <rect x="10" y="10" width="44" height="44" rx="10" fill="#28405a"/>
+      <path d="M20 34h24l-5 7h-14zM26 29l5-6 5 6" fill="none" stroke="#8fd5e7" stroke-width="2"/>
+      <text x="68" y="29" class="label">전투 드론</text><text x="68" y="48" class="small">성장 2 / 8</text>
+    </g>
+    <g transform="translate(130 432)">
+      <rect width="256" height="64" rx="14" fill="#1d2c42" stroke="#344a67"/>
+      <rect x="10" y="10" width="44" height="44" rx="10" fill="#28405a"/>
+      <path d="M24 45h16V29H24zM32 20v9M18 47h28" fill="none" stroke="#b1c6dc" stroke-width="2"/>
+      <text x="68" y="29" class="label">터렛 설치</text><text x="68" y="48" class="small">성장 4 / 9</text>
+    </g>
+    <g transform="translate(130 508)">
+      <rect width="256" height="64" rx="14" fill="#1d2c42" stroke="#344a67"/>
+      <rect x="10" y="10" width="44" height="44" rx="10" fill="#28405a"/>
+      <circle cx="32" cy="32" r="13" fill="none" stroke="#9a84e4" stroke-width="2"/><path d="M22 42l20-20" stroke="#d4c9ff" stroke-width="2"/>
+      <text x="68" y="29" class="label">스피어 트랩</text><text x="68" y="48" class="small">성장 1 / 7</text>
+    </g>
+    <g transform="translate(130 584)">
+      <rect width="256" height="64" rx="14" fill="#17263a" stroke="#2b3e58"/>
+      <rect x="10" y="10" width="44" height="44" rx="10" fill="#22364e"/>
+      <path d="M21 42l10-20 9 8-10 18z" fill="none" stroke="#7891ab" stroke-width="2"/>
+      <text x="68" y="29" class="label" fill="#b8c6d8">창</text><text x="68" y="48" class="small">성장 0 / 8</text>
+    </g>
+    <text x="140" y="705" class="tiny">선택한 공격만 상세 트리를 표시합니다.</text>
+  </g>
+
+  <!-- Tree canvas -->
+  <g class="k">
+    <rect x="428" y="176" width="1058" height="630" rx="18" fill="#101a29" stroke="#344863"/>
+    <text x="464" y="216" class="title" font-size="24">포격 성장</text>
+    <text x="464" y="241" class="subtitle">획득한 노드는 주황색 경로로 표시됩니다 · 읽기 전용</text>
+    <rect x="1309" y="199" width="143" height="31" rx="15" fill="#20334b"/>
+    <circle cx="1328" cy="214" r="5" fill="#f29b43"/><text x="1341" y="219" class="small">활성 7 / 13</text>
+    <path d="M452 264h1010" stroke="#31435d"/>
+
+    <!-- connections: inactive first -->
+    <g fill="none" stroke="#43556e" stroke-width="4" stroke-linecap="round">
+      <path d="M625 503 C690 503 697 418 760 418"/>
+      <path d="M625 503 C690 503 697 618 760 618"/>
+      <path d="M895 418 C956 418 970 348 1030 348"/>
+      <path d="M895 618 C956 618 970 688 1030 688"/>
+      <path d="M1165 348 C1222 348 1232 423 1292 423"/>
+      <path d="M1165 688 C1222 688 1232 593 1292 593"/>
+    </g>
+    <!-- active paths -->
+    <g fill="none" stroke="#f29b43" stroke-width="5" stroke-linecap="round" filter="url(#glow)">
+      <path d="M625 503 C690 503 697 418 760 418"/>
+      <path d="M895 418 C956 418 970 348 1030 348"/>
+    </g>
+
+    <!-- root -->
+    <g transform="translate(490 459)">
+      <rect width="135" height="88" rx="14" fill="#d86934" stroke="#ffd083" stroke-width="2"/>
+      <path d="M58 53l10-30 11 30h-8v10h-7V53z" fill="#fff1d3"/>
+      <text x="67" y="78" class="nodeTitle">포격</text>
+    </g>
+    <!-- active nodes -->
+    <g transform="translate(760 374)">
+      <rect width="135" height="88" rx="14" fill="#2c4055" stroke="#f29b43" stroke-width="2"/>
+      <circle cx="18" cy="18" r="6" fill="#f29b43"/>
+      <text x="67" y="42" class="nodeTitle">연사 장치</text><text x="67" y="63" class="nodeText">공격 속도 +15%</text>
+    </g>
+    <g transform="translate(1030 304)">
+      <rect width="135" height="88" rx="14" fill="#2c4055" stroke="#f29b43" stroke-width="2"/>
+      <circle cx="18" cy="18" r="6" fill="#f29b43"/>
+      <text x="67" y="42" class="nodeTitle">탄속 증폭</text><text x="67" y="63" class="nodeText">치명 확률 증가</text>
+    </g>
+    <g transform="translate(1292 379)">
+      <rect width="135" height="88" rx="14" fill="#1b293c" stroke="#40536c" stroke-width="2"/>
+      <path d="M108 15h14v14" fill="none" stroke="#647791" stroke-width="2"/><text x="67" y="42" class="lockedTitle">정밀 장전</text><text x="67" y="63" class="lockedText">다음 노드</text>
+    </g>
+    <!-- lower locked branch -->
+    <g transform="translate(760 574)">
+      <rect width="135" height="88" rx="14" fill="#1b293c" stroke="#40536c" stroke-width="2"/>
+      <path d="M108 15h14v14" fill="none" stroke="#647791" stroke-width="2"/><text x="67" y="42" class="lockedTitle">관통 탄환</text><text x="67" y="63" class="lockedText">관통 횟수 +1</text>
+    </g>
+    <g transform="translate(1030 644)">
+      <rect width="135" height="88" rx="14" fill="#1b293c" stroke="#40536c" stroke-width="2"/>
+      <path d="M108 15h14v14" fill="none" stroke="#647791" stroke-width="2"/><text x="67" y="42" class="lockedTitle">파편 분열</text><text x="67" y="63" class="lockedText">마지막 적 위치</text>
+    </g>
+    <g transform="translate(1292 549)">
+      <rect width="135" height="88" rx="14" fill="#1b293c" stroke="#40536c" stroke-width="2"/>
+      <path d="M108 15h14v14" fill="none" stroke="#647791" stroke-width="2"/><text x="67" y="42" class="lockedTitle">폭발 탄두</text><text x="67" y="63" class="lockedText">첫 피격 시 폭발</text>
+    </g>
+
+    <!-- footer legend -->
+    <rect x="460" y="754" width="994" height="32" rx="10" fill="#17263a"/>
+    <circle cx="484" cy="770" r="6" fill="#f29b43"/><text x="496" y="775" class="tiny">획득</text>
+    <circle cx="560" cy="770" r="6" fill="#31455f" stroke="#647791"/><text x="572" y="775" class="tiny">미획득</text>
+    <text x="1430" y="775" class="tiny" text-anchor="end">공격 아이콘 선택 · 트리 확인 · 계속하기</text>
+  </g>
+</svg>

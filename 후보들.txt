@@ -1,0 +1,151 @@
+효과음 후보 목록 (Pixabay)
+* 아직 청음 전. 제목·태그·길이만 보고 추린 후보이며 확정 시 AUDIO_DESIGN.md의 확정 후보로 옮긴다.
+* 확정한 클립은 URL과 제작자를 크레딧 문서에 기록한다.
+
+==================================================
+0. 완료음
+==================================================
+[StageClear]
+- UI Mission Complete Chime (SoundShelfStudio) - 확정. 스테이지 클리어와 시스템 완료 등록의 기본음
+  https://pixabay.com/sound-effects/film-special-effects-ui-mission-complete-chime-527522/
+
+[WaveClear]
+- Digital Success Chime (SoyNoviembre) - 확정·다운로드 완료. 웨이브 정리의 밝은 디지털 성공음
+  https://pixabay.com/sound-effects/search/digital%20success%20chime/
+
+[GameOver]
+- UI Loading End Fail (SoundShelfStudio) - 확정·다운로드 완료. 방어 실패 후 흩어지며 결과 화면으로 전환
+  https://pixabay.com/sound-effects/search/ui%20loading%20end%20fail/
+
+[BarrierBreak]
+- Low UI Error Buzz (Turning_Pages) - 확정·다운로드 완료. 배리어가 피해를 받는 동안 쓰는 짧고 부드러운 시스템 경고음이다. 0.8초 재생 간격을 적용하며, HP가 0이면 재생하지 않고 바로 GameOver로 전환한다.
+  https://pixabay.com/sound-effects/technology-low-ui-error-buzz-608634/
+
+[WaveStart]
+- UI Interface 03 (Universfield) - 확정·다운로드 완료. 새 웨이브로 전환되는 가상 시스템 신호
+  https://pixabay.com/sound-effects/film-special-effects-ui-interface-03-277552/
+
+==================================================
+1. 마르스 공격 (지금 사용 - 우선 구현)
+==================================================
+방향: 기계적이고 가벼운 반동. 둥글고 짧게, 날카로운 고역 피함.
+실제 총기 녹음(pistol shot 계열)은 고역이 날카로워 제외.
+
+[AttackStart]
+- UI Sound 24 (juniorsoundays, 1초) - 확정. 앞 0.10~0.15초만 사용
+  https://pixabay.com/sound-effects/film-special-effects-ui-sound-24-527861/
+- Arcade Shot (Universfield, 짧음) - 1순위. 캐주얼한 방향
+  https://pixabay.com/sound-effects/film-special-effects-arcade-shot-152053/
+- Sci-Fi Blaster Shot (Universfield, 짧음) - 화기 느낌이 조금 더 강함
+  https://pixabay.com/sound-effects/film-special-effects-sci-fi-blaster-shot-229313/
+- Short Whoosh Swipe (biww) - 포격·드론의 한 번의 탄막 발사 묶음에만. 날카로우면 제외
+  https://pixabay.com/sound-effects/film-special-effects-short-whoosh-swipe-sound-effect-561941/
+
+[AttackSustain]
+- Mechanical Robotic Motor (freesound_community, 1초) - 거친 마찰음으로 제외
+  https://pixabay.com/sound-effects/film-special-effects-mechanical-robotic-motor-37130/
+
+(스피어 트랩 등 종료 연출은 4번 공용 AttackResolve 후보 참고)
+
+==================================================
+2. 주피터 공격 (묵직하게)
+==================================================
+방향: 저역이 받쳐 주는 전기 충격. 꼬리는 짧게 트리밍(앞 0.15~0.3초).
+제안 조합: Electric Spell Impact + Bass Impact #03을 겹쳐 클립 하나로 구워 사용.
+
+[AttackStart]
+- Electric Spell Impact (DRAGON-STUDIO, 2초) - 낙뢰 1순위
+  https://pixabay.com/sound-effects/film-special-effects-electric-spell-impact-393918/
+- Lightning Spell Impact (DRAGON-STUDIO, 2초) - 같은 시리즈, 변주용
+  https://pixabay.com/sound-effects/film-special-effects-lightning-spell-impact-393920/
+- Deep Whoosh - Bass Impact Effect #03 (AberrantRealities, 4초) - 서브 베이스. 전기음 밑에 까는 무게 레이어
+  https://pixabay.com/sound-effects/film-special-effects-deep-whoosh-bass-impact-effect-03-407109/
+- Deep Whoosh - Bass Impact Effect #02 (AberrantRealities, 4초) - 럼블 계열 대안
+  https://pixabay.com/sound-effects/film-special-effects-deep-whoosh-bass-impact-effect-02-407111/
+- Boom (Copyright Free) (DRAGON-STUDIO, 1초) - 가장 짧은 둔탁음. 폭발 성격이라 볼륨 낮춰 검토
+  https://pixabay.com/sound-effects/horror-boom-copyright-free-487662/
+- Powerful Cannon Shot 02 (Universfield, 1초) - 묵직함은 충분하나 과할 수 있음
+  https://pixabay.com/sound-effects/horror-powerful-cannon-shot-02-487887/
+
+[중력 계열 AttackResolve 활용 가능]
+- Bass Impact 계열 (위 #02, #03) - 종료음이 과해지지 않게 주의
+
+==================================================
+3. 새턴 공격 (가볍고 속도감 있게)
+==================================================
+방향: 1초 이하의 짧고 날렵한 에어로 휙 소리. 같은 시리즈로 변주를 모으면 음색이 일관됨.
+
+[AttackStart]
+- Fast Swoosh 02 (Universfield, 1초) - 속도감 1순위
+  https://pixabay.com/sound-effects/film-special-effects-fast-swoosh-02-352855/
+- Fast Swoosh 06 (Universfield, 1초) - 같은 계열, 변주용
+  https://pixabay.com/sound-effects/film-special-effects-fast-swoosh-06-567195/
+- Fast Whoosh (StudioKolomna, 1초)
+  https://pixabay.com/sound-effects/film-special-effects-fast-whoosh-118248/
+- Clean Whoosh (DRAGON-STUDIO, 1초) - 깔끔한 공기감
+  https://pixabay.com/sound-effects/film-special-effects-clean-whoosh-382726/
+- Simple Whoosh (DRAGON-STUDIO, 길이 미확인) - Clean Whoosh와 같은 시리즈
+  https://pixabay.com/sound-effects/film-special-effects-simple-whoosh-382724/
+- teleport (freesound_community, 1초) - 포탈·파종 등 공간 계열
+  https://pixabay.com/sound-effects/film-special-effects-teleport-90137/
+- Dramatic Whoosh Swing (DRAGON-STUDIO, 1초) - 베기 인상이 강해 보조용만
+  https://pixabay.com/sound-effects/film-special-effects-dramatic-whoosh-swing-487667/
+
+==================================================
+4. 공용 AttackSustain / AttackResolve
+==================================================
+[AttackSustain - 범위공격 존재 시 공용 루프 1개]
+- energy hum (firestorm185, 0:16) - 마르스 트랩의 장 전개·유지 후보. 무음으로 루프 대기하다 범위공격이 1개 이상이면 0.25~0.40초 페이드 인, 모두 사라지면 페이드 아웃
+  https://pixabay.com/sound-effects/film-special-effects-energy-hum-29083/
+- Portal_Idle (freesound_community, 0:44) - 루프형이라 현재 기준에서 제외
+  https://pixabay.com/sound-effects/film-special-effects-portal-idle-34022/
+- Whoosh Sci-Fi Portal HD (VirtualZero, 0:08) - 포탈 활성화 시작음 후보. 앞 0.3~1초만 사용
+  https://pixabay.com/sound-effects/film-special-effects-whoosh-sci-fi-portal-hd-374800/
+- Hum Loop (Smice_6, 길이 미확인) - 루프형이라 현재 기준에서 제외
+  https://pixabay.com/sound-effects/hum-loop-64146/
+
+[AttackResolve - 큰 종료 연출]
+- Portal Phase Jump (freesound_community, 1초) - 1순위
+  https://pixabay.com/sound-effects/film-special-effects-portal-phase-jump-6355/
+- the portal (freesound_community, 1초) - 대안
+  https://pixabay.com/sound-effects/film-special-effects-the-portal-90750/
+- Sci-fi Portal Jump 05 (DRAGON-STUDIO, 3초) - 앞부분 트리밍 필요. 01~04도 있음
+  https://pixabay.com/sound-effects/film-special-effects-sci-fi-portal-jump-05-416165/
+
+==================================================
+5. 스테이지 배경음 - 기계 환경음
+==================================================
+기준 곡: Hyper (Absolute Space Sci-Fi, itch.io)
+  https://voltzsupreme.itch.io/absolute-space-sci-fi
+  100 BPM, 4/4 가정, 182.400초(76마디, 마디당 2.4초)
+방향: 후반으로 갈수록 적이 기계화 -> 간헐적으로 들리는 가볍고 부드러운 기계 움직임 소리.
+날카로운 소리 제외, 보조적으로 작게.
+
+[분위기 베드]
+- 같은 곡의 High Noise 스템 (Hyper - F - High Noise.wav)
+  곡 전체에서 거의 일정한 중역 노이즈. 길이가 BGM과 같아 동기화 불필요
+
+[기계 회전음]
+- sfx-cassette-tape-motor (freesound_community, 0:59) - 청음 결과 가장 편하게 들림. 3~5초씩 잘라 간헐 재생
+  https://pixabay.com/sound-effects/technology-sfx-cassette-tape-motor-30698/
+
+[금속 타격 - 모터 시작 시점에 아주 드물게(8마디에 한 번 이하), 필요 없으면 생략]
+- MetalPerc04_13 (freesound_community, 3초) - "ambient drum" 태그
+  https://pixabay.com/sound-effects/musical-metalperc04-13-107432/
+- Hit Metal Pipe (SoundReality, 12초) - 울림이 길어 앞부분만 쓰고 꼬리는 짧게 페이드
+  https://pixabay.com/sound-effects/film-special-effects-hit-metal-pipe-399088/
+
+[보류 - 청음에서 괜찮으면 재검토]
+- Mechanical Robotic Motor (1초) - 가벼운 서보음. 1번 마르스 지속음 후보와 겹침
+- CD Player mechanics (0:08), Motor Starting (0:05), Robot mechanism 024/014 (AudioPapkin)
+- 제외: MechanicalClamp, Mechanical Slide, hydraulics, Factory with Robotic arm movements and metal sounds, Robot Hand (날카로울 가능성)
+
+==================================================
+6. UI (참고 - 기존 후보)
+==================================================
+- UI Sound 70 (juniorsoundays) - UiConfirm 확정
+  https://pixabay.com/sound-effects/film-special-effects-ui-sound-70-527837/
+- UI Click Deep (SoundShelfStudio) - 공용 UI 후보. 확정 전까지 UI Sound 70 유지
+  https://pixabay.com/sound-effects/technology-ui-click-deep-512211/
+- UI Sound 24 - 마르스 AttackStart로 확정했으므로 UI 후보에서 제외
+  https://pixabay.com/sound-effects/film-special-effects-ui-sound-24-527861/

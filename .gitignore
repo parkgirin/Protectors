@@ -7,6 +7,18 @@
 [Ll]ogs/
 [Uu]ser[Ss]ettings/
 
+# Unity Version Control workspace metadata
+.plastic/
+plastic4/
+
+# Local build, crash, and preview artifacts
+Protectors_BurstDebugInformation_DoNotShip/
+tmp/
+hs_err_pid*.log
+replay_pid*.log
+Assets/Scripts/Audio/Editor/AudioLayerPreviewCache.wav
+Assets/Scripts/Audio/Editor/AudioLayerPreviewCache.wav.meta
+
 # MemoryCaptures & Recordings
 [Mm]emoryCaptures/
 [Rr]ecordings/

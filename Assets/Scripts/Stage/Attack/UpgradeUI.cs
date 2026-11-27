@@ -18,13 +18,13 @@ public class UpgradeUI : MonoBehaviour
         Transform nameTr = transform.Find("Name");
         Transform descTr = transform.Find("Description");
 
-        if (iconTr == null || nameTr == null || descTr == null)
+        if (nameTr == null || descTr == null)
         {
-            Debug.LogError("UpgradeUI ÇÏÀ§ UI ±¸Á¶°¡ Àß¸øµÇ¾ú½À´Ï´Ù.");
+            Debug.LogError("UpgradeUI í•˜ìœ„ UI êµ¬ì¡°ê°€ ì˜ëª»ë˜ì—ˆìŠµë‹ˆë‹¤.");
             return;
         }
 
-        iconImage = iconTr.GetComponent<Image>();
+        if (iconTr != null) iconImage = iconTr.GetComponent<Image>();
         nameText = nameTr.GetComponent<TextMeshProUGUI>();
         descriptionText = descTr.GetComponent<TextMeshProUGUI>();
     }
@@ -32,13 +32,19 @@ public class UpgradeUI : MonoBehaviour
     public void SetUI(string icon, string name, string description)
     {
         SetIcon(icon);
+        SetText(name, description);
+    }
+
+    public void SetText(string name, string description)
+    {
+        if (nameText == null || descriptionText == null) return;
         nameText.text = name;
         descriptionText.text = description;
     }
 
     private void SetIcon(string icon)
     {
-        if (string.IsNullOrEmpty(spritePath)) return;
+        if (iconImage == null || string.IsNullOrEmpty(spritePath)) return;
 
         Sprite sprite = Resources.Load<Sprite>(spritePath + icon);
 

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" aria-labelledby="title desc">
+  <title id="title">포격 성장 트리</title>
+  <desc id="desc">포격 전용 재료로 과중량 탄막과 불안정 탄막에 도달하는 간단한 순서도. 파란 선은 재료 한 개, 초록 선은 두 개, 주황 점선은 세 개 재료를 뜻한다.</desc>
+  <defs>
+    <marker id="blue" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0L8 4.5 0 9z" fill="#4A90E2"/></marker>
+    <marker id="green" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0L8 4.5 0 9z" fill="#70AD47"/></marker>
+    <marker id="orange" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0L8 4.5 0 9z" fill="#ED7D31"/></marker>
+    <style>
+      .k{font-family:'Malgun Gothic','Noto Sans KR',Arial,sans-serif;fill:#111}.title{font-size:31px;font-weight:700}.sub{font-size:17px;fill:#555}.label{font-size:20px}.small{font-size:16px;fill:#555}.node{fill:#fff;stroke:#8f8f8f;stroke-width:1.5}.nodeText{font-size:19px;font-weight:600;text-anchor:middle}.nodeSub{font-size:14px;fill:#555;text-anchor:middle}.final{fill:#FFF200;stroke:#d3bd00;stroke-width:1.5}.finalText{font-size:25px;font-weight:700;text-anchor:middle}.option{fill:#f7f7f7;stroke:#a6a6a6;stroke-width:1.2}.optionText{font-size:17px;font-weight:600;text-anchor:middle}.optionSub{font-size:13px;fill:#555;text-anchor:middle}
+    </style>
+  </defs>
+  <rect width="1920" height="1080" fill="#fff"/>
+
+  <g class="k"><text x="70" y="70" class="title">포격 성장 트리</text><text x="70" y="101" class="sub">포격 전용 재료를 모아 두 최종 형태 중 하나를 선택</text></g>
+  <g class="k"><line x1="70" y1="135" x2="150" y2="135" stroke="#4A90E2" stroke-width="3" marker-end="url(#blue)"/><text x="170" y="141" class="small">재료 1개</text><line x1="340" y1="135" x2="420" y2="135" stroke="#70AD47" stroke-width="3" marker-end="url(#green)"/><text x="440" y="141" class="small">재료 2개 모두</text><line x1="660" y1="135" x2="740" y2="135" stroke="#ED7D31" stroke-width="3" stroke-dasharray="9 6" marker-end="url(#orange)"/><text x="760" y="141" class="small">재료 3개 모두</text></g>
+  <line x1="70" y1="170" x2="1850" y2="170" stroke="#d9d9d9"/>
+
+  <!-- Shared upgrades: intentionally separated from final-form materials. -->
+  <g class="k"><text x="90" y="225" class="label">공용 강화</text><text x="90" y="253" class="small">다른 공격과 공유 가능 · 최종 형태 해금 조건에는 포함되지 않음</text></g>
+  <g class="k"><text x="520" y="226" class="label">화력 강화</text><text x="700" y="226" class="label">연사 강화</text><text x="880" y="226" class="label">탄속 강화</text><text x="1060" y="226" class="label">치명타</text><text x="1210" y="226" class="label">흡혈</text><text x="1340" y="226" class="label">사거리</text></g>
+  <line x1="70" y1="280" x2="1850" y2="280" stroke="#d9d9d9"/>
+
+  <!-- Main root. -->
+  <g class="k"><rect x="850" y="330" width="220" height="70" rx="8" class="node"/><text x="960" y="373" class="nodeText">포격</text><text x="960" y="393" class="nodeSub">포격 런타임</text></g>
+  <g class="k"><rect x="865" y="440" width="190" height="35" rx="6" fill="#f4cccc" stroke="#cc0000"/><text x="960" y="464" class="nodeText" font-size="16">포격 전용 잠금</text></g>
+  <line x1="960" y1="400" x2="960" y2="440" stroke="#777" stroke-width="2"/>
+
+  <!-- Materials. -->
+  <g class="k"><rect x="250" y="550" width="190" height="62" rx="7" class="node"/><text x="345" y="583" class="nodeText">포탄 합체</text><text x="345" y="603" class="nodeSub">포탄 수 1발 고정</text><rect x="540" y="550" width="190" height="62" rx="7" class="node"/><text x="635" y="583" class="nodeText">크기 강화</text><text x="635" y="603" class="nodeSub">포격 전용 재료</text><rect x="830" y="550" width="190" height="62" rx="7" class="node"/><text x="925" y="583" class="nodeText">관통 강화</text><text x="925" y="603" class="nodeSub">포격 전용 재료</text><rect x="1200" y="550" width="190" height="62" rx="7" class="node"/><text x="1295" y="583" class="nodeText">파편 생성</text><text x="1295" y="603" class="nodeSub">포격 전용 재료</text><rect x="1490" y="550" width="190" height="62" rx="7" class="node"/><text x="1585" y="583" class="nodeText">폭발</text><text x="1585" y="603" class="nodeSub">포격 전용 재료</text></g>
+  <g fill="none" stroke="#4A90E2" stroke-width="3" marker-end="url(#blue)"><path d="M885 475L345 550"/><path d="M922 475L635 550"/><path d="M960 475V550"/><path d="M998 475L1295 550"/><path d="M1035 475L1585 550"/></g>
+
+  <!-- Final requirements. -->
+  <g fill="none" stroke="#ED7D31" stroke-width="3" stroke-dasharray="9 6" marker-end="url(#orange)"><path d="M440 612L650 700"/><path d="M730 612L720 700"/><path d="M1020 612L790 700"/></g>
+  <g fill="none" stroke="#70AD47" stroke-width="3" marker-end="url(#green)"><path d="M1390 612L1440 700"/><path d="M1490 612L1540 700"/></g>
+  <g class="k"><text x="525" y="684" class="small">합체 + 크기 + 관통</text><text x="1415" y="684" class="small">파편 + 폭발</text></g>
+  <!-- Orange: merge + size + pierce. Green: fragment + explosion. -->
+  <g fill="none" stroke-linecap="round"><path d="M545 808H930V1000H820" stroke="#f6a156" stroke-width="4" stroke-dasharray="10 7" marker-end="url(#orange)"/><path d="M835 808H930V1000H820" stroke="#f6a156" stroke-width="4" stroke-dasharray="10 7" marker-end="url(#orange)"/><path d="M835 913H930V1000H820" stroke="#f6a156" stroke-width="4" stroke-dasharray="10 7" marker-end="url(#orange)"/><path d="M1535 808H1275V1000H1380" stroke="#85c46c" stroke-width="4" marker-end="url(#green)"/><path d="M1595 808H1275V1000H1380" stroke="#85c46c" stroke-width="4" marker-end="url(#green)"/></g>
+  <g class="k"><text x="850" y="979" class="note">합체 + 크기 + 관통</text><text x="1295" y="979" class="note">파편 + 폭발</text></g>
+  <g class="k"><rect x="665" y="1000" width="310" height="104" rx="16" fill="url(#final)" stroke="#fff0a1" stroke-width="2" filter="url(#glow)"/><text x="820" y="1042" class="finalT">초대형 관통탄</text><text x="820" y="1067" class="finalS">한 발 고정 · 큰 판정 · 관통 처리</text><text x="820" y="1088" class="finalS">패널티: 포탄 추가 잠금</text><rect x="1225" y="1000" width="310" height="104" rx="16" fill="url(#final)" stroke="#fff0a1" stroke-width="2" filter="url(#glow)"/><text x="1380" y="1042" class="finalT">파편 폭렬탄</text><text x="1380" y="1067" class="finalS">파편과 폭발의 군집 연쇄 처리</text><text x="1380" y="1088" class="finalS">패널티: 크기 -35% · 탄속 -25%</text></g>
+  <!-- Orange: merge + size + pierce. Green: fragment + explosion. -->
+  <g fill="none" stroke-linecap="round"><path d="M545 808H930V1000H820" stroke="#f6a156" stroke-width="4" stroke-dasharray="10 7" marker-end="url(#orange)"/><path d="M835 808H930V1000H820" stroke="#f6a156" stroke-width="4" stroke-dasharray="10 7" marker-end="url(#orange)"/><path d="M835 913H930V1000H820" stroke="#f6a156" stroke-width="4" stroke-dasharray="10 7" marker-end="url(#orange)"/><path d="M1535 808H1275V1000H1380" stroke="#85c46c" stroke-width="4" marker-end="url(#green)"/><path d="M1595 808H1275V1000H1380" stroke="#85c46c" stroke-width="4" marker-end="url(#green)"/></g>
+  <g class="k"><text x="820" y="979" class="note" text-anchor="middle">포탄 추가 2회 + 합체 + 크기 + 관통 · 포격 Lv.5</text><text x="1380" y="979" class="note" text-anchor="middle">파편 + 폭발 · 실제 최소 5회 투자 · 포격 Lv.5</text></g>
+  <g class="k"><rect x="665" y="1000" width="310" height="104" rx="16" fill="url(#final)" stroke="#fff0a1" stroke-width="2" filter="url(#glow)"/><text x="820" y="1042" class="finalT">초대형 관통탄</text><text x="820" y="1067" class="finalS">한 발 고정 · 큰 판정 · 관통 처리</text><text x="820" y="1088" class="finalS">패널티: 포탄 추가 잠금</text><rect x="1225" y="1000" width="310" height="104" rx="16" fill="url(#final)" stroke="#fff0a1" stroke-width="2" filter="url(#glow)"/><text x="1380" y="1042" class="finalT">파편 폭렬탄</text><text x="1380" y="1067" class="finalS">파편과 폭발의 군집 연쇄 처리</text><text x="1380" y="1088" class="finalS">패널티: 크기 -35% · 탄속 -25%</text></g>
+
+  <!-- Final forms. -->
+  <g class="k"><rect x="570" y="700" width="300" height="100" rx="8" class="final"/><text x="720" y="742" class="finalText">과중량 탄막</text><text x="720" y="770" class="nodeSub">한 발 고정 · 큰 판정 · 관통</text><text x="720" y="790" class="nodeSub">포탄 추가 잠금</text><rect x="1340" y="700" width="300" height="100" rx="8" class="final"/><text x="1490" y="742" class="finalText">불안정 탄막</text><text x="1490" y="770" class="nodeSub">확률 연쇄 폭발 · 재분열</text><text x="1490" y="790" class="nodeSub">크기 -35% · 탄속 -25%</text></g>
+  <g class="k"><text x="960" y="735" class="small">둘 중 하나만 선택</text></g>
+
+  <!-- Dedicated options. -->
+  <g fill="none" stroke="#4A90E2" stroke-width="3" marker-end="url(#blue)"><path d="M720 800L465 875"/><path d="M720 800V875"/><path d="M720 800L975 875"/><path d="M1490 800L1360 875"/><path d="M1490 800L1620 875"/></g>
+  <g class="k"><rect x="355" y="875" width="220" height="72" rx="7" class="option"/><text x="465" y="906" class="optionText">과관통 탄두</text><text x="465" y="928" class="optionSub">관통 +2 · 탄속 -15%</text><rect x="610" y="875" width="220" height="72" rx="7" class="option"/><text x="720" y="906" class="optionText">운동량 축적</text><text x="720" y="928" class="optionSub">관통마다 다음 피해 +15%</text><rect x="865" y="875" width="220" height="72" rx="7" class="option"/><text x="975" y="906" class="optionText">충격 관성</text><text x="975" y="928" class="optionSub">강한 넉백 · 간격 +10%</text><rect x="1250" y="875" width="220" height="72" rx="7" class="option"/><text x="1360" y="906" class="optionText">연쇄 반응</text><text x="1360" y="928" class="optionSub">70% → 42% → 25%, 3차 종료</text><rect x="1510" y="875" width="220" height="72" rx="7" class="option"/><text x="1620" y="906" class="optionText">재분열 포탄</text><text x="1620" y="928" class="optionSub">100% → 45% → 20%, 3차 종료</text></g>
+  <g class="k"><rect x="1260" y="985" width="460" height="34" rx="6" fill="#fce5cd" stroke="#ED7D31" stroke-dasharray="7 4"/><text x="1490" y="1008" class="small" text-anchor="middle">연쇄 반응과 재분열 포탄은 배타 선택</text></g>
+</svg>

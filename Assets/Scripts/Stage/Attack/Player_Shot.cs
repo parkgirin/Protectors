@@ -2,85 +2,16 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
+// ì´ì „ ì”¬ë„ ìƒˆ ê³µê²© êµ¬ì„± ì»¨íŠ¸ë¡¤ëŸ¬ë¥¼ ì‚¬ìš©í•˜ë„ë¡ ë³´ìž¥í•˜ëŠ” í˜¸í™˜ìš© ì»´í¬ë„ŒíŠ¸ë‹¤.
 public class Player_Shot : MonoBehaviour
 {
-    public float attackTimer = 0f;           // ¹ß»ç ÁÖ±â Ã¼Å©
-    public float targetCheckTimer = 0f;      // Å¸°Ù ÃßÀû ÁÖ±â Ã¼Å©
-    public GameObject currentTarget;         // ÃÖ±Ù¿¡ Ã£Àº Àû (Enemy GameObject)
-
-    private void OnEnable()
+    public float attackTimer = 0f;           // ë°œì‚¬ ì£¼ê¸° ì²´í¬
+    public float targetCheckTimer = 0f;      // íƒ€ê²Ÿ ì¶”ì  ì£¼ê¸° ì²´í¬
+    public GameObject currentTarget;         // ìµœê·¼ì— ì°¾ì€ ì  (Enemy GameObject)
+    private void Awake()
     {
-
-    }
-
-    private void Update()
-    {
-        if (StageManager.Instance == null || StageManager.Instance.context == null)
-            return;
-
-        AttackRuntimeData attack = StageManager.Instance.context.RuntimeAttack;
-        if (attack == null)
-            return;
-
-        attackTimer += Time.deltaTime;
-        targetCheckTimer += Time.deltaTime;
-
-        if (attackTimer >= attack.attackInterval)
-        {
-            TryAttack(attack);
-        }
-    }
-
-    private void TryAttack(AttackRuntimeData attack)
-    {
-        currentTarget = EnemyManager.Instance.GetClosestEnemy(
-            transform.position,
-            attack.range
-        );
-
-        Shoot(currentTarget, attack.bulletCount, attack.bulletSpreadAngle);
-        attackTimer = 0f;
-    }
-
-    public void Shoot(GameObject target, int bulletCount, float spreadAngle = 10f)
-    {
-        // 1. ±âÁØ ¹æÇâ ¼³Á¤
-        Vector3 baseDirection = (target != null)
-            ? (target.transform.position - transform.position).normalized
-            : transform.up;
-
-        // 2. Áß½É °¢µµ (¶óµð¾È ¡æ µµ)
-        float baseAngle = Mathf.Atan2(baseDirection.y, baseDirection.x) * Mathf.Rad2Deg;
-
-        // 3. °¢µµ °£°Ý °è»ê
-        float angleStep = (bulletCount > 1) ? spreadAngle / (bulletCount - 1) : 0f;
-        float startAngle = baseAngle - (spreadAngle / 2f);
-
-        // 4. ÃÑ¾Ë »ý¼º ·çÇÁ
-        for (int i = 0; i < bulletCount; i++)
-        {
-            GameObject bullet = (StageManager.Instance != null) ? StageManager.Instance.GetBullet() : null;
-            if (bullet == null)
-            {
-                Debug.LogWarning("ÃÑ¾ËÀ» Ç®¿¡¼­ °¡Á®¿Ã ¼ö ¾ø½À´Ï´Ù.");
-                continue;
-            }
-
-            // ÇöÀç ÃÑ¾Ë °¢µµ
-            float currentAngle = startAngle + (angleStep * i);
-
-            // °¢µµ¸¦ ¹æÇâ º¤ÅÍ·Î º¯È¯
-            Vector3 dir = new Vector3(
-                Mathf.Cos(currentAngle * Mathf.Deg2Rad),
-                Mathf.Sin(currentAngle * Mathf.Deg2Rad),
-                0
-            );
-
-            // À§Ä¡/°¢µµ Àû¿ë
-            bullet.transform.position = transform.position;
-            bullet.transform.rotation = Quaternion.Euler(0, 0, currentAngle - 90);
-            bullet.SetActive(true);
-        }
+        if (GetComponent<AttackController>() == null)
+            gameObject.AddComponent<AttackController>();
     }
 
     private bool showRange;
